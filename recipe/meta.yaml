@@ -1,6 +1,6 @@
 {% set name = "earthengine-api" %}
-{% set version = "1.7.55" %}
-{% set sha256 = "6230149ab794deb8e7ff03f54fc3093af9c010c1f015f996298b08e127fc5c7c" %}
+{% set version = "1.7.56" %}
+{% set sha256 = "53127f6ab8529ef276d6a02a0a79a7abb92cec8f4b9781591043c3e344896a20" %}
 
 package:
   name: {{ name|lower }}
